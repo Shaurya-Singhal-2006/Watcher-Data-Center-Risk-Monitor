@@ -1,0 +1,23 @@
+{
+  "name": "watcher-risk-monitor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.cjs"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.9",
+    "mqtt": "^5.16.0",
+    "net-snmp": "^3.29.1",
+    "protobufjs": "^8.8.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
